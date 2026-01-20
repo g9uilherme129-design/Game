@@ -1,0 +1,5 @@
+{
+  "name": "Neon Arrow Survivor",
+  "description": "Um jogo de tiro espacial estilo arcade onde você controla uma nave em forma de seta, sobrevivendo a ondas de inimigos com visuais neon e feedbacks táticos gerados por IA.",
+  "requestFramePermissions": []
+}
